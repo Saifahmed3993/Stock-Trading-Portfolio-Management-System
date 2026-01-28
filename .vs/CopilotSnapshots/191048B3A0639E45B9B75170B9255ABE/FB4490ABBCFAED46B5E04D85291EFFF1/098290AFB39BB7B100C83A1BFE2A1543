@@ -1,0 +1,11 @@
+﻿using Core.Delegates;
+
+public class TradeService
+{
+    public TradeExecutedHandler? OnTradeExecuted;
+
+    public void ExecuteTrade(Trade trade)
+    {
+        OnTradeExecuted?.Invoke(trade);
+    }
+}

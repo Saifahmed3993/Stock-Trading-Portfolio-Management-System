@@ -1,0 +1,216 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|c:\\users\\saif\\source\\repos\\stock-trading\u0026portfolio-management-system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|c:\\users\\saif\\source\\repos\\stock-trading\u0026portfolio-management-system\\core\\models\\trade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|solutionrelative:core\\models\\trade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|c:\\users\\saif\\source\\repos\\stock-trading\u0026portfolio-management-system\\core\\delegates\\tradeexecuteddelegate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|solutionrelative:core\\delegates\\tradeexecuteddelegate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|c:\\users\\saif\\source\\repos\\stock-trading\u0026portfolio-management-system\\core\\models\\portfolio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|solutionrelative:core\\models\\portfolio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|c:\\users\\saif\\source\\repos\\stock-trading\u0026portfolio-management-system\\core\\models\\stock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|solutionrelative:core\\models\\stock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|c:\\users\\saif\\source\\repos\\stock-trading\u0026portfolio-management-system\\subscribers\\consolenotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|solutionrelative:subscribers\\consolenotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|c:\\users\\saif\\source\\repos\\stock-trading\u0026portfolio-management-system\\services\\tradeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|solutionrelative:services\\tradeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|c:\\users\\saif\\source\\repos\\stock-trading\u0026portfolio-management-system\\core\\events\\pricechangedeventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|solutionrelative:core\\events\\pricechangedeventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|c:\\users\\saif\\source\\repos\\stock-trading\u0026portfolio-management-system\\core\\enums\\tradetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|solutionrelative:core\\enums\\tradetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|c:\\users\\saif\\source\\repos\\stock-trading\u0026portfolio-management-system\\services\\marketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35909F13-E802-4230-9B29-DECB6A1660EE}|Stock-Trading\u0026Portfolio-Management-System.csproj|solutionrelative:services\\marketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:24:38.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Portfolio.cs",
+              "DocumentMoniker": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Core\\Models\\Portfolio.cs",
+              "RelativeDocumentMoniker": "Core\\Models\\Portfolio.cs",
+              "ToolTip": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Core\\Models\\Portfolio.cs",
+              "RelativeToolTip": "Core\\Models\\Portfolio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:27:24.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Trade.cs",
+              "DocumentMoniker": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Core\\Models\\Trade.cs",
+              "RelativeDocumentMoniker": "Core\\Models\\Trade.cs",
+              "ToolTip": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Core\\Models\\Trade.cs",
+              "RelativeToolTip": "Core\\Models\\Trade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:27:10.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Stock.cs",
+              "DocumentMoniker": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Core\\Models\\Stock.cs",
+              "RelativeDocumentMoniker": "Core\\Models\\Stock.cs",
+              "ToolTip": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Core\\Models\\Stock.cs",
+              "RelativeToolTip": "Core\\Models\\Stock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:26:56.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PriceChangedEventArgs.cs",
+              "DocumentMoniker": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Core\\Events\\PriceChangedEventArgs.cs",
+              "RelativeDocumentMoniker": "Core\\Events\\PriceChangedEventArgs.cs",
+              "ToolTip": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Core\\Events\\PriceChangedEventArgs.cs",
+              "RelativeToolTip": "Core\\Events\\PriceChangedEventArgs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:27:37.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TradeExecutedDelegate.cs",
+              "DocumentMoniker": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Core\\Delegates\\TradeExecutedDelegate.cs",
+              "RelativeDocumentMoniker": "Core\\Delegates\\TradeExecutedDelegate.cs",
+              "ToolTip": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Core\\Delegates\\TradeExecutedDelegate.cs",
+              "RelativeToolTip": "Core\\Delegates\\TradeExecutedDelegate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:27:52.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TradeService.cs",
+              "DocumentMoniker": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Services\\TradeService.cs",
+              "RelativeDocumentMoniker": "Services\\TradeService.cs",
+              "ToolTip": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Services\\TradeService.cs",
+              "RelativeToolTip": "Services\\TradeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:28:51.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConsoleNotifier.cs",
+              "DocumentMoniker": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Subscribers\\ConsoleNotifier.cs",
+              "RelativeDocumentMoniker": "Subscribers\\ConsoleNotifier.cs",
+              "ToolTip": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Subscribers\\ConsoleNotifier.cs",
+              "RelativeToolTip": "Subscribers\\ConsoleNotifier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:29:26.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TradeType.cs",
+              "DocumentMoniker": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Core\\Enums\\TradeType.cs",
+              "RelativeDocumentMoniker": "Core\\Enums\\TradeType.cs",
+              "ToolTip": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Core\\Enums\\TradeType.cs",
+              "RelativeToolTip": "Core\\Enums\\TradeType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:26:38.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MarketService.cs",
+              "DocumentMoniker": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Services\\MarketService.cs",
+              "RelativeDocumentMoniker": "Services\\MarketService.cs",
+              "ToolTip": "C:\\Users\\SAIF\\source\\repos\\Stock-Trading\u0026Portfolio-Management-System\\Services\\MarketService.cs",
+              "RelativeToolTip": "Services\\MarketService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:28:35.941Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
