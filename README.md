@@ -22,27 +22,19 @@ This project demonstrates strong **C# fundamentals** and clean architecture with
 Stock-Trading-Portfolio-Management-System
 │
 ├── Core
-│ ├── Enums
-│ │ └── TradeType.cs
-│ │
-│ ├── Models
-│ │ ├── Stock.cs
-│ │ ├── Trade.cs
-│ │ └── Portfolio.cs
-│ │
-│ ├── Events
-│ │ └── PriceChangedEventArgs.cs
-│ │
-│ └── Delegates
-│ └── TradeExecutedDelegate.cs
+│   ├── Enums
+│   ├── Models
+│   ├── Events
+│   └── Delegates
 │
 ├── Services
-│ └── TradeService.cs
 │
 ├── Subscribers
-│ └── ConsoleNotifier.cs
 │
-└── Program.cs
+├── Program.cs
+├── Stock-Trading-Portfolio-Management-System.csproj
+├── README.md
+└── .gitignore
 
 ---
 
